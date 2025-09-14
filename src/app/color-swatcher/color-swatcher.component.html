@@ -1,0 +1,13 @@
+<div 
+  class="swatch-container" 
+  [style.backgroundColor]="currentBackgroundColor"
+>
+  <div 
+    class="circle" 
+    *ngFor="let color of colors" 
+    [style.backgroundColor]="color"
+    (mouseenter)="setBackground(color)"
+    (mouseleave)="resetBackground()"
+  >
+  </div>
+</div>
